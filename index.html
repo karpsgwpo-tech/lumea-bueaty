@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMÉA BEAUTY — Beauty, Made Effortless.</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,sans-serif;color:#2d2527;background:#fffaf8}a{text-decoration:none;color:inherit}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:#fffaf8;position:sticky;top:0;z-index:10;border-bottom:1px solid #f0e5e1}
+.logo{font-family:Georgia,serif;font-size:25px;letter-spacing:4px}.links{display:flex;gap:28px;font-size:14px}.icons{display:flex;gap:16px;font-size:20px;cursor:pointer}
+.hero{min-height:620px;padding:80px 8%;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#f8e6e7,#fff8f5)}
+.hero-text{max-width:520px}.eyebrow{letter-spacing:3px;font-size:12px;margin-bottom:20px}.hero h1{font:62px Georgia,serif;line-height:1.02;margin-bottom:22px}.hero p{font-size:17px;line-height:1.7;color:#66595b;margin-bottom:30px}
+.btn{display:inline-block;padding:15px 27px;background:#2d2527;color:white;border:none;cursor:pointer;letter-spacing:1px;font-size:12px}.btn.alt{background:transparent;color:#2d2527;border:1px solid #2d2527;margin-left:10px}
+.hero-art{width:390px;height:390px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 10%,#f3c9cb 11% 42%,#c9878d 43% 60%,#8b565e 61%);box-shadow:0 30px 70px #cfa9aa;display:flex;align-items:center;justify-content:center;color:white;font:26px Georgia,serif}
+section{padding:80px 7%}.section-title{text-align:center;font:38px Georgia,serif;margin-bottom:42px}.categories,.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.cat{padding:55px 20px;text-align:center;background:#f6ece9;font:25px Georgia,serif;border-radius:4px}.product{background:white;border:1px solid #eee3df;padding-bottom:18px}.product-img{height:260px;background:linear-gradient(145deg,#f8e6e7,#ead2c9);display:flex;align-items:center;justify-content:center;font:30px Georgia,serif;color:#76545a}.product-info{padding:18px}.product h3{font:20px Georgia,serif;margin-bottom:7px}.price{margin:10px 0 15px}.add{width:100%;padding:11px;border:1px solid #2d2527;background:white;cursor:pointer}.about{background:#f5e9e6;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.about h2{font:42px Georgia,serif;margin-bottom:18px}.about p{line-height:1.8;color:#65595a}.newsletter{text-align:center;background:#2d2527;color:white}.newsletter h2{font:40px Georgia,serif;margin-bottom:12px}.newsletter p{color:#ddd;margin-bottom:25px}.newsletter input{padding:15px;width:280px;border:0}.newsletter button{padding:15px 22px;border:0;background:#e7bfc1;cursor:pointer}
+footer{padding:30px 7%;display:flex;justify-content:space-between;font-size:13px;color:#776b6c}.cart{position:fixed;right:20px;bottom:20px;background:#2d2527;color:white;padding:15px 20px;border-radius:30px;box-shadow:0 10px 30px #aaa;display:none}
+@media(max-width:800px){.links{display:none}.hero{flex-direction:column;gap:50px;text-align:center}.hero h1{font-size:46px}.hero-art{width:280px;height:280px}.categories,.products{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.product-img{height:210px}}
+@media(max-width:500px){.categories,.products{grid-template-columns:1fr}.hero{padding:55px 6%}section{padding:60px 6%}.btn.alt{margin-left:0;margin-top:10px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">LUMÉA</div><div class="links"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#new">New Arrivals</a><a href="#about">About</a></div><div class="icons"><span>⌕</span><span>♡</span><span onclick="toggleCart()">🛍</span></div></nav>
+
+<main id="home">
+<section class="hero"><div class="hero-text"><div class="eyebrow">LUXURY BEAUTY • EVERYDAY RITUAL</div><h1>Beauty, Made Effortless.</h1><p>Discover skincare and cosmetics designed to bring out your natural beauty—with a little extra glow.</p><a class="btn" href="#shop">SHOP NOW</a><a class="btn alt" href="#new">EXPLORE</a></div><div class="hero-art">LUMÉA<br>GLOW</div></section>
+
+<section><h2 class="section-title">Shop by Category</h2><div class="categories"><div class="cat">Makeup</div><div class="cat">Skincare</div><div class="cat">Lip Care</div><div class="cat">Fragrance</div></div></section>
+
+<section id="shop"><h2 class="section-title">Best Sellers</h2><div class="products" id="productGrid"></div></section>
+
+<section id="new" class="about"><div><h2>Your daily glow ritual.</h2><p>LUMÉA creates beauty essentials that feel as good as they look. Our collection is made for simple routines, soft glam, and confident everyday beauty.</p></div><div class="cat" style="min-height:300px;display:flex;align-items:center;justify-content:center">GLOW<br>WITH<br>LUMÉA</div></section>
+
+<section id="about"><h2 class="section-title">Loved by our customers</h2><div class="categories"><div class="cat" style="font:16px Arial;line-height:1.6">★★★★★<br>“My new favorite beauty brand. Everything feels so luxurious.”<br><small>— Mia R.</small></div><div class="cat" style="font:16px Arial;line-height:1.6">★★★★★<br>“The packaging and products are absolutely beautiful.”<br><small>— Sophia L.</small></div><div class="cat" style="font:16px Arial;line-height:1.6">★★★★★<br>“Simple, elegant, and perfect for my daily routine.”<br><small>— Ava C.</small></div><div class="cat" style="font:16px Arial;line-height:1.6">★★★★★<br>“I keep coming back for the glow!”<br><small>— Chloe M.</small></div></div></section>
+
+<section class="newsletter"><h2>Glow starts here.</h2><p>Get beauty tips, new launches, and exclusive offers.</p><input id="email" type="email" placeholder="Your email address"><button onclick="subscribe()">JOIN</button></section>
+</main>
+<footer><span>© 2026 LUMÉA BEAUTY</span><span>Instagram • TikTok • Pinterest</span></footer>
+<div class="cart" id="cart">🛍 Cart: <span id="count">0</span> item(s)</div>
+
+<script>
+const products=[
+["Rose Glow Blush","₱899"],["Velvet Lip Oil","₱749"],["Cloud Skin Serum","₱1,299"],["Lumière Mist","₱999"],
+["Silk Foundation","₱1,199"],["Soft Focus Concealer","₱849"],["Hydra Cream","₱1,099"],["Petal Eau de Parfum","₱1,499"]
+];
+let count=0;
+document.getElementById("productGrid").innerHTML=products.map((p,i)=>`
+<div class="product"><div class="product-img">${i%2?"LIP":"LUMÉA"}</div><div class="product-info"><h3>${p[0]}</h3><div>★★★★★</div><div class="price">${p[1]}</div><button class="add" onclick="addCart()">ADD TO CART</button></div></div>`).join("");
+function addCart(){count++;document.getElementById("count").textContent=count;document.getElementById("cart").style.display="block"}
+function toggleCart(){document.getElementById("cart").style.display="block"}
+function subscribe(){let e=document.getElementById("email");if(e.value)alert("Welcome to LUMÉA BEAUTY!");else alert("Please enter your email.");}
+</script>
+</body></html>
